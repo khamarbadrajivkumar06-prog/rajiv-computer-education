@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root{
+  --primary:#0B3D91;
+  --secondary:#FF8C00;
+  --dark:#081B33;
+  --light:#F8FAFC;
+  --text:#1F2937;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#ffffff;
+  color:#111827;
+  overflow-x:hidden;
+}
+
+section{
+  padding:90px 7%;
+}
+
+.gradient-bg{
+  background:linear-gradient(135deg,#0B3D91 0%,#072B63 100%);
+}
+
+.orange-gradient{
+  background:linear-gradient(135deg,#FF8C00,#FFA726);
+}
+
+.glass{
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.15);
+}
+
+.shadow-premium{
+  box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.title{
+  font-size:48px;
+  font-weight:800;
+}
+
+.subtitle{
+  color:#6B7280;
+}
+
+.btn-primary{
+  background:#FF8C00;
+  color:white;
+  padding:14px 30px;
+  border-radius:12px;
+}
+
+.card{
+  border-radius:18px;
+  background:white;
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#0B3D91;
+}
